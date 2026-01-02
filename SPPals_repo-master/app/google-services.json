@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "307503881240",
+    "firebase_url": "https://sp-pals-22eab-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "sp-pals-22eab",
+    "storage_bucket": "sp-pals-22eab.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:307503881240:android:891c50cde4ef2ba426376d",
+        "android_client_info": {
+          "package_name": "com.example.sppals"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCdCGhQzrioG7i06rhq_nVm1jdshZen6l8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:307503881240:android:3362f4e0a1b4e0cd26376d",
+        "android_client_info": {
+          "package_name": "com.sp.sppals"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCdCGhQzrioG7i06rhq_nVm1jdshZen6l8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,18 @@
+<!-- res/menu/post_filter.xml -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/filter_all"
+        android:title="All" />
+    <item
+        android:id="@+id/filter_content"
+        android:title="Content" />
+    <item
+        android:id="@+id/filter_announcement"
+        android:title="Announcement" />
+    <item
+        android:id="@+id/filter_lost_found"
+        android:title="Lost And Found" />
+    <item
+        android:id="@+id/cca"
+        android:title="CCA" />
+</menu>
